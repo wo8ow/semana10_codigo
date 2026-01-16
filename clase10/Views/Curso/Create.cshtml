@@ -1,0 +1,42 @@
+﻿@model clase10.Models.CursoModel
+
+@{
+    ViewData["Title"] = "Nuevo Curso";
+}
+
+<h1>Registrar Curso</h1>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Name" class="control-label">Nombre del Curso</label>
+                <input asp-for="Name" class="form-control" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="Description" class="control-label">Descripción</label>
+                <textarea asp-for="Description" class="form-control"></textarea>
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="duracionHoras" class="control-label">Duración (Horas)</label>
+                <input asp-for="duracionHoras" class="form-control" />
+                <span asp-validation-for="duracionHoras" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-3">
+                <label class="control-label">Asignar Estudiante</label>
+                <select asp-for="EstudianteModelId" class="form-control" asp-items="ViewBag.EstudianteModelId">
+                    <option value="">-- Seleccione un Estudiante --</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Crear Curso" class="btn btn-success" />
+                <a asp-action="Index" class="btn btn-secondary">Regresar</a>
+            </div>
+        </form>
+    </div>
+</div>

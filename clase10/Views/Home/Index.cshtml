@@ -1,0 +1,34 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Sistema de Gestión Académica</h1>
+    <p>Bienvenido al panel de control de la Clase 10.</p>
+
+    <div class="row mt-5">
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Módulo de Estudiantes</h5>
+                    <p class="card-text">Gestione el registro, edición y consulta de alumnos.</p>
+                    <a asp-controller="Estudiante" asp-action="Index" class="btn btn-primary">
+                        Ir a Estudiantes
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Módulo de Cursos</h5>
+                    <p class="card-text">Administre los cursos y su relación con los estudiantes.</p>
+                    <a asp-controller="Curso" asp-action="Index" class="btn btn-success">
+                        Ir a Cursos
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
